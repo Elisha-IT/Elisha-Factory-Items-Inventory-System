@@ -1,0 +1,17 @@
+User Name : didulanimesh_db_user 
+password : FuThglzgSfXzlE8U
+
+URL : mongodb+srv://didulanimesh_db_user:FuThglzgSfXzlE8U@cluster0.eww6nul.mongodb.net/?appName=Cluster0
+
+
+
+🚀 Next Steps for Production
+
+Deploy Backend → Render.com / Railway.app / Heroku
+Deploy Frontend → Vercel / Netlify
+Domain Setup → Buy domain, configure DNS
+SSL Certificate → Auto on Vercel/Render
+Environment Variables → Set production URLs
+Database Backup → MongoDB Atlas automated backups
+Monitoring → Error tracking (Sentry)
+Analytics → Google Analytics
